@@ -408,7 +408,7 @@ public void order() throws Exception {
 ```
 
 ## 1-5 文档下载
-[下载DEMO以及开发文档](https://github.com/sunbin520/exchange-api)
+[下载DEMO以及开发文档](https://github.com/goodvalueapi/api)
 
 ## 1-6 常见问题
 ### 访问限制
